@@ -1,0 +1,39 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+flutter_*.png
+*.lock
+
+# Visual Studio Code
+.vscode/
+.idea/
+
+# Android
+android/.gradle/
+android/app/release/
+android/local.properties
+android/key.properties
+
+# Windows
+windows/flutter/
+windows/CMakeFiles/
+windows/Makefile
+windows/runner/Debug/
+windows/runner/Release/
+
+
+# Web
+web/generated_plugin_registrant.dart
+
+# Misc
+*.iml
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+*.exe
+*.apk
+*.aab
